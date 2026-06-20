@@ -111,15 +111,10 @@ blogger-ai-agent/
 ├── requirements.txt      # Daftar dependensi library Python
 ├── app.py                # File utama (Streamlit Dashboard & Controller)
 ├── run_local.bat         # Script cepat untuk menjalankan aplikasi lokal
-├── doc/                  # Berisi dokumen panduan, spesifikasi (PRD.md), dan log (progress.md)
 └── credentials/          # (Opsional) Tempat meletakkan credentials.json Google OAuth
 ```
 
 ---
-
-## 🔒 Keamanan & Praktik Terbaik
-- **JANGAN** pernah mengkomit file `.env`, `credentials.json`, atau `token.json` ke repositori publik. Semuanya telah didaftarkan dalam `.gitignore`.
-- Selalu tinjau draf yang telah di-push di dasbor Blogger asli sebelum memublikasikannya secara online.
 
 ## 📄 Lisensi
 Proyek ini dibuat untuk keperluan utilitas otomatisasi blogging (Internal/Pribadi).
